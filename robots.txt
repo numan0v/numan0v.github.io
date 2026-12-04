@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://numan0v.github.io/sitemap.xml
