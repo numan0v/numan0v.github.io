@@ -520,3 +520,62 @@ a {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* Services */
+
+.services {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #1c202e;
+    border: 1px solid #303344;
+    border-radius: 16px;
+    padding: 35px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+    box-shadow: 0 0 25px #8b5cf630;
+}
+
+.service-card h3 {
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+.service-price {
+    display: block;
+    color: #a78bfa;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.service-card .btn {
+    display: inline-block;
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
