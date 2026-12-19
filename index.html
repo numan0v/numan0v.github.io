@@ -66,12 +66,17 @@
         <a href="#home" class="logo"> numan<span>0v.</span> </a>
 
         <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
         </ul>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
       </nav>
     </header>
 
@@ -79,25 +84,28 @@
       <!-- Hero -->
       <section class="hero container" id="home">
         <div class="hero-content">
-          <p class="subtitle">HELLO, I'M</p>
+          <p class="subtitle" data-i18n="heroHello">HELLO, I'M</p>
 
           <h1>
             Muhammadrizo
-            <span>Web Developer.</span>
+            <span data-i18n="heroRole">Web Developer.</span>
           </h1>
 
-          <p class="description">
+          <p class="description" data-i18n="heroDesc">
             I build modern, responsive websites for businesses and individuals.
           </p>
 
           <div class="hero-buttons">
-            <a href="#projects" class="btn primary"> View Projects </a>
+            <a href="#projects" class="btn primary" data-i18n="heroView">
+              View Projects
+            </a>
 
             <a
               href="https://t.me/numan0v_r"
               target="_blank"
               rel="noopener noreferrer"
               class="btn secondary"
+              data-i18n="heroContact"
             >
               Contact Me
             </a>
@@ -118,20 +126,22 @@
 
       <!-- About -->
       <section class="about container" id="about">
-        <p class="section-label">GET TO KNOW ME</p>
+        <p class="section-label" data-i18n="aboutLabel">GET TO KNOW ME</p>
 
-        <h2 class="section-title">About <span>Me</span></h2>
+        <h2 class="section-title" data-i18n-html="aboutTitle">
+          About <span>Me</span>
+        </h2>
 
         <div class="about-card">
-          <h3>I'm Muhammadrizo, a Web Developer.</h3>
+          <h3 data-i18n="aboutHeading">I'm Muhammadrizo, a Web Developer.</h3>
 
-          <p>
+          <p data-i18n="aboutP1">
             I am a passionate web developer from Uzbekistan. I create modern,
             responsive and user-friendly websites for businesses and
             individuals.
           </p>
 
-          <p>
+          <p data-i18n="aboutP2">
             I enjoy learning new technologies and building projects that solve
             real-world problems.
           </p>
@@ -141,6 +151,7 @@
             class="btn primary"
             target="_blank"
             rel="noopener noreferrer"
+            data-i18n="aboutGithub"
           >
             My GitHub
           </a>
@@ -149,50 +160,101 @@
 
       <!-- Skills -->
       <section class="skills container" id="skills">
-        <p class="section-label">WHAT I KNOW</p>
+        <p class="section-label" data-i18n="skillsLabel">WHAT I KNOW</p>
 
-        <h2 class="section-title">My <span>Skills</span></h2>
+        <h2 class="section-title" data-i18n-html="skillsTitle">
+          My <span>Skills</span>
+        </h2>
 
         <div class="skills-grid">
           <div class="skill-card">
             <h3>HTML5</h3>
-            <p>Website structure</p>
+            <p data-i18n="skillHtml">Website structure</p>
           </div>
 
           <div class="skill-card">
             <h3>CSS3</h3>
-            <p>Modern responsive design</p>
+            <p data-i18n="skillCss">Modern responsive design</p>
           </div>
 
           <div class="skill-card">
             <h3>Python</h3>
-            <p>Programming</p>
+            <p data-i18n="skillPython">Programming</p>
           </div>
 
           <div class="skill-card">
             <h3>Django</h3>
-            <p>Backend development</p>
+            <p data-i18n="skillDjango">Backend development</p>
           </div>
 
           <div class="skill-card">
             <h3>Git &amp; GitHub</h3>
-            <p>Version control</p>
+            <p data-i18n="skillGit">Version control</p>
           </div>
 
           <div class="skill-card">
             <h3>Linux</h3>
-            <p>Development environment</p>
+            <p data-i18n="skillLinux">Development environment</p>
           </div>
         </div>
       </section>
 
       <!-- Projects -->
       <section class="projects container" id="projects">
-        <p class="section-label">MY RECENT WORK</p>
+        <p class="section-label" data-i18n="projLabel">MY RECENT WORK</p>
 
-        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <h2 class="section-title" data-i18n-html="projTitle">
+          Featured <span>Projects</span>
+        </h2>
 
         <div class="projects-grid">
+          <!-- Black Horse Motors -->
+          <article class="project-card">
+            <img
+              src="images/black-horse.webp"
+              alt="Black Horse Motors car dealership website"
+              class="project-image"
+              loading="lazy"
+            />
+
+            <div class="project-content">
+              <h3>Black Horse Motors</h3>
+
+              <p data-i18n="bhDesc">
+                A sports car dealership website with a searchable catalog,
+                favorites, detail modal and a validated contact form.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span data-i18n="tagResponsive">Responsive</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/numan0v/black-horse"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn secondary"
+                >
+                  GitHub
+                </a>
+
+                <a
+                  href="https://numan0v.github.io/black-horse/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn primary"
+                  data-i18n="liveDemo"
+                >
+                  Live Demo ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
           <!-- Al-jabr Library -->
           <article class="project-card">
             <div class="project-slider">
@@ -227,7 +289,7 @@
             <div class="project-content">
               <h3>Al-jabr Library</h3>
 
-              <p>
+              <p data-i18n="ajDesc">
                 A school library management system for managing students, books,
                 borrowing and returning books.
               </p>
@@ -240,20 +302,13 @@
               </div>
 
               <div class="project-links">
-                <a
-                  href="https://github.com/numan0v"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn secondary"
-                >
-                  GitHub
-                </a>
-
+                
                 <a
                   href="https://numanov.pythonanywhere.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn primary"
+                  data-i18n="liveDemo"
                 >
                   Live Demo ↗
                 </a>
@@ -295,7 +350,9 @@
             <div class="project-content">
               <h3>Propharm</h3>
 
-              <p>A pharmaceutical website project built using HTML and CSS.</p>
+              <p data-i18n="ppDesc">
+                A pharmaceutical website project built using HTML and CSS.
+              </p>
 
               <div class="project-tags">
                 <span>HTML</span>
@@ -311,9 +368,20 @@
                 >
                   GitHub
                 </a>
+
+                 <a
+                  href="https://numan0v.github.io/Propharm/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn primary"
+                  data-i18n="liveDemo"
+                >
+                  Live Demo ↗
+                </a>
               </div>
             </div>
           </article>
+
           <!-- Golden Restaurant -->
           <article class="project-card">
             <img
@@ -326,7 +394,7 @@
             <div class="project-content">
               <h3>Golden Restaurant</h3>
 
-              <p>
+              <p data-i18n="grDesc">
                 A premium restaurant demo website featuring an elegant design,
                 food menu, photo gallery and responsive layout.
               </p>
@@ -335,7 +403,7 @@
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
-                <span>Responsive</span>
+                <span data-i18n="tagResponsive">Responsive</span>
               </div>
 
               <div class="project-links">
@@ -353,6 +421,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn primary"
+                  data-i18n="liveDemo"
                 >
                   Live Demo ↗
                 </a>
@@ -364,24 +433,36 @@
 
       <!-- Services -->
       <section class="services container" id="services">
-        <p class="section-label">WHAT I OFFER</p>
+        <p class="section-label" data-i18n="svcLabel">WHAT I OFFER</p>
 
-        <h2 class="section-title">My <span>Services</span></h2>
+        <h2 class="section-title" data-i18n-html="svcTitle">
+          My <span>Services</span>
+        </h2>
 
         <div class="services-grid">
           <!-- Landing Page -->
           <div class="service-card">
-            <h3>Landing Page</h3>
+            <h3 data-i18n="svcLandingTitle">Landing Page</h3>
 
-            <p>Modern websites for products and advertising.</p>
+            <p data-i18n="svcLandingDesc">
+              Modern websites for products and advertising.
+            </p>
 
-            <span class="service-price"> From 300 000 UZS </span>
+            <span
+              class="service-price"
+              data-i18n="priceFrom"
+              data-amount="300 000"
+            >
+              From 300 000 UZS
+            </span>
 
             <a
               href="https://t.me/numan0v_r"
               target="_blank"
               rel="noopener noreferrer"
               class="btn"
+              data-i18n="orderNow"
+              data-order="svcLandingTitle"
             >
               Order Now
             </a>
@@ -389,17 +470,27 @@
 
           <!-- Business Website -->
           <div class="service-card">
-            <h3>Business Website</h3>
+            <h3 data-i18n="svcBusinessTitle">Business Website</h3>
 
-            <p>Professional websites for small businesses.</p>
+            <p data-i18n="svcBusinessDesc">
+              Professional websites for small businesses.
+            </p>
 
-            <span class="service-price"> From 700 000 UZS </span>
+            <span
+              class="service-price"
+              data-i18n="priceFrom"
+              data-amount="700 000"
+            >
+              From 700 000 UZS
+            </span>
 
             <a
               href="https://t.me/numan0v_r"
               target="_blank"
               rel="noopener noreferrer"
               class="btn"
+              data-i18n="orderNow"
+              data-order="svcBusinessTitle"
             >
               Order Now
             </a>
@@ -407,17 +498,27 @@
 
           <!-- Portfolio Website -->
           <div class="service-card">
-            <h3>Portfolio Website</h3>
+            <h3 data-i18n="svcPortfolioTitle">Portfolio Website</h3>
 
-            <p>Personal websites to showcase your work.</p>
+            <p data-i18n="svcPortfolioDesc">
+              Personal websites to showcase your work.
+            </p>
 
-            <span class="service-price"> From 350 000 UZS </span>
+            <span
+              class="service-price"
+              data-i18n="priceFrom"
+              data-amount="350 000"
+            >
+              From 350 000 UZS
+            </span>
 
             <a
               href="https://t.me/numan0v_r"
               target="_blank"
               rel="noopener noreferrer"
               class="btn"
+              data-i18n="orderNow"
+              data-order="svcPortfolioTitle"
             >
               Order Now
             </a>
@@ -425,17 +526,27 @@
 
           <!-- Responsive Design -->
           <div class="service-card">
-            <h3>Responsive Design</h3>
+            <h3 data-i18n="svcResponsiveTitle">Responsive Design</h3>
 
-            <p>Mobile-friendly and responsive websites.</p>
+            <p data-i18n="svcResponsiveDesc">
+              Mobile-friendly and responsive websites.
+            </p>
 
-            <span class="service-price"> From 200 000 UZS </span>
+            <span
+              class="service-price"
+              data-i18n="priceFrom"
+              data-amount="200 000"
+            >
+              From 200 000 UZS
+            </span>
 
             <a
               href="https://t.me/numan0v_r"
               target="_blank"
               rel="noopener noreferrer"
               class="btn"
+              data-i18n="orderNow"
+              data-order="svcResponsiveTitle"
             >
               Order Now
             </a>
@@ -445,11 +556,13 @@
 
       <!-- Contact -->
       <section class="contact container" id="contact">
-        <p class="section-label">GET IN TOUCH</p>
+        <p class="section-label" data-i18n="contactLabel">GET IN TOUCH</p>
 
-        <h2 class="section-title">Contact <span>Me</span></h2>
+        <h2 class="section-title" data-i18n-html="contactTitle">
+          Contact <span>Me</span>
+        </h2>
 
-        <p class="contact-description">
+        <p class="contact-description" data-i18n="contactDesc">
           Have a project in mind? Let's work together!
         </p>
 
@@ -489,7 +602,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p>© 2026 numan0v. All rights reserved.</p>
+      <p data-i18n="footer">© 2026 numan0v. All rights reserved.</p>
     </footer>
 
     <!-- JavaScript -->
